@@ -1,0 +1,133 @@
+/* Page and heading type selectors */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  background-color: #f3e5d9;
+  color: #382620;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: clamp(18px, 5vw, 42px);
+  background-color: #fffaf3;
+  border: 1px solid #caa68f;
+  border-radius: 20px;
+}
+
+h1,
+h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.15;
+}
+
+h1 {
+  margin: 0 0 16px;
+  color: #4b241b;
+  text-align: center;
+  font-size: clamp(2rem, 6vw, 3.5rem);
+}
+
+h2 {
+  margin: 0 0 12px;
+  color: #713728;
+  font-size: 1.65rem;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 28px;
+  border: 3px solid #925f48;
+  border-radius: 14px;
+  width:288px;
+  height:180px;
+}
+
+p {
+  margin: 0 0 10px;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+/* ID selector: the page has one description. */
+#description {
+  margin-bottom: 18px;
+  padding: 18px;
+  border: 1px solid #aa7962;
+  border-radius: 12px;
+}
+
+/* Class selector: this style could be reused on other recipe pages. */
+.ingredients-section {
+  margin-bottom: 18px;
+  padding: 18px;
+  background-color: #f3e3d5;
+  border-radius: 12px;
+}
+
+/* Descendant selector: only list items inside the ingredients box. */
+.ingredients-section li {
+  color: #553127;
+}
+
+.ingredients-section ul,
+.steps-section ol {
+  margin: 0;
+  padding-left: 24px;
+}
+
+.steps-section {
+  padding: 18px;
+}
+
+.steps-section li + li {
+  margin-top: 8px;
+}
+
+#more-recipes {
+  margin-top: 18px;
+  padding: 18px 0 0;
+  border-top: 1px solid #caa68f;
+}
+
+/* Remove bullets only from the More Recipes list. */
+#more-recipes ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#more-recipes li + li {
+  margin-top: 8px;
+}
+
+/* The border distinguishes these links without relying on color alone. */
+a {
+  display: inline-block;
+  padding: 7px 14px;
+  border: 1px solid #925f48;
+  border-radius: 8px;
+  color: #722d20;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+a:hover {
+  background-color: #f3e3d5;
+  text-decoration: underline;
+}
+
+a:focus-visible {
+  outline: 3px solid #713728;
+  outline-offset: 3px;
+}
